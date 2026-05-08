@@ -8,3 +8,5 @@ output.json
 *.egg-info/
 .mcp.json
 tmp/
+.claude/
+.idea/
